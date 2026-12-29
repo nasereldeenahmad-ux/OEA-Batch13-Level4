@@ -5,7 +5,7 @@
 
 ### 🗂 فهرس المقررات الدراسية
 
-* ✅ **01. الحديث (2):** [مجلد Drive](https://drive.google.com/drive/folders/1vNzQhnY0-NBT_ui07eRMAxeueAjxKjY_?usp=sharing)
+* ✅ **01. الحديث (2):** [مجلد Drive](https://google.com)
 * ✅ **02. الفقه (4):** [مجلد Drive](https://google.com)
 * ✅ **03. القواعد الفقهية:** [مجلد Drive](https://google.com)
 * ✅ **04. الأديان والفرق:** [مجلد Drive](https://google.com)
@@ -14,3 +14,4 @@
 
 ### 🤝 رسالة المشروع
 نسأل الله أن يبارك في هذا الجهد، وأن ينفع به طلاب العلم في امتحاناتهم، ويجعله صدقة جارية.
+
